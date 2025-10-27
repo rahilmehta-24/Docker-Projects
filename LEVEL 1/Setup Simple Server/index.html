@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>My Nginx App</title>
+	<style>
+		body { font-family: Segoe UI, Arial, sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #f7f9fc; }
+		.card { padding: 2rem; border-radius: 8px; background: #fff; box-shadow: 0 4px 14px rgba(13,38,76,0.08); text-align: center; max-width: 720px; }
+		h1 { margin: 0 0 0.5rem 0; }
+		p { margin: 0.25rem 0; }
+		small { color: #6b7280; }
+	</style>
+</head>
+<body>
+	<div class="card">
+		<h1>Hello from my-nginx-app</h1>
+		<p>This is a sample page served by nginx inside a Docker container.</p>
+		<p id="time"></p>
+		<small>Server: nginx • Static test page</small>
+	</div>
+	<script>
+		// show the current build/time for quick verification
+		document.getElementById('time').textContent = 'Built at: ' + new Date().toLocaleString();
+	</script>
+</body>
+</html>
